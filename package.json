@@ -1,0 +1,37 @@
+{
+  "name": "upliftaid-adminpanelbackend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "nodemon --watch \"src/**/*.ts\" --exec \"tsx\" src/index.ts",
+    "format": "prettier --write 'src/**/*.ts'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DEEPAK-KUMAR-VERMA-GITHUB/Upliftaid-adminpanelbackend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/DEEPAK-KUMAR-VERMA-GITHUB/Upliftaid-adminpanelbackend/issues"
+  },
+  "homepage": "https://github.com/DEEPAK-KUMAR-VERMA-GITHUB/Upliftaid-adminpanelbackend#readme",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.1.0",
+    "nodemon": "^3.1.10",
+    "prettier": "^3.6.2",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2"
+  }
+}
